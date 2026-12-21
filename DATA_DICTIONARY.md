@@ -62,3 +62,7 @@ Facility locations are proxies, not records of any transporter (see README, Data
 CSV files in `synthetic/` and `real_networks/` hold the aggregates behind the manuscript tables.
 `real_networks/regions_meta12.csv` lists the twelve districts with facility counts, area, density and
 distance statistics.
+
+## Routing check
+
+`docs/routing_check.csv`: `source` (real or syn), `instance`, `tour` (full or sub17: 17 random stops), `stops`, `simulator_km` (cheapest insertion + 2-opt), `reference_km` (OR-Tools guided local search, 2-4 s) and `gap_pct` (simulator relative to reference; negative when the simulator is shorter). Run `python docs/routing_check.py` from the repository root.
