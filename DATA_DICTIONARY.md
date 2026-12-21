@@ -72,3 +72,9 @@ distance statistics.
 `docs/register_2015_districts.csv`: per-district puskesmas counts, power source and pustu from the 2015 Ministry of Health register. `docs/sensitivity_register_counts.csv`: puskesmas in the register, in the proxy network before and after matching, and travel saved (%) by forecasting, 95% reporting and freezers at 25% of facilities (fixed service days, three seeds), plus the number of runs (of six) in which those freezers beat 95% reporting.
 
 `docs/hospital_daily_total.csv`: date and total daily weight (kg, all colour-coded categories) from the Kharadi monthly reports, 1,304 days. `docs/real_daily_series.py` prints the statistics of Table S6; `docs/fetch_hospital_reports.py` rebuilds the CSV from the PDFs.
+
+## docs/robust_gate4_oracle.csv, docs/robust_gate4_spur_A2.csv, docs/robust_gate4_spur_A5.csv
+One row per run. `kind` is `oracle` (clairvoyant policy, both generation structures, seeds 0-9) or `spur` (location error, fixed service days, seeds 0-4).
+`region`, `structure`, `seed` as in `real_networks/multi12_long.csv`; `scenario` is the policy or lever; `km_month` is travel per 30 days; `late` is the share of bags overdue;
+`freezers` is the number of freezers; `cost_month` is `km_month` x Rp 9,000 plus `freezers` x Rp 81,000. In the `spur` files each facility is placed a random access distance
+(uniform, up to 2 or 5 km; file suffix) from its mapped node, added to every leg that touches it. `docs/gate4_summary.txt` is the output of `docs/analyze_gate4.py`.
