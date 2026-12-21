@@ -2,8 +2,7 @@
 
 Code, instances and raw results for the manuscript
 
-> Irawan D, Sudarmaji, Samsudin I. *Freezers, reports or forecasts? Comparing levers for compliant
-> medical-waste collection under storage deadlines.* Submitted to Socio-Economic Planning Sciences.
+> Irawan D, Sudarmaji, Samsudin I. *Freezers, reports or forecasts? Comparing levers for compliant medical-waste collection under storage deadlines.* Manuscript under review.
 
 Indonesian regulation (Permen LHK P.56/2015) allows infectious healthcare waste to be stored for two
 days above 0 °C or ninety days at or below 0 °C. The repository simulates collection from small
