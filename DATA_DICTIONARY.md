@@ -66,3 +66,7 @@ distance statistics.
 ## Routing check
 
 `docs/routing_check.csv`: `source` (real or syn), `instance`, `tour` (full or sub17: 17 random stops), `stops`, `simulator_km` (cheapest insertion + 2-opt), `reference_km` (OR-Tools guided local search, 2-4 s) and `gap_pct` (simulator relative to reference; negative when the simulator is shorter). Run `python docs/routing_check.py` from the repository root.
+
+## Register check
+
+`docs/register_2015_districts.csv`: per-district puskesmas counts, power source and pustu from the 2015 Ministry of Health register. `docs/sensitivity_register_counts.csv`: puskesmas in the register, in the proxy network before and after matching, and travel saved (%) by forecasting, 95% reporting and freezers at 25% of facilities (fixed service days, three seeds), plus the number of runs (of six) in which those freezers beat 95% reporting.

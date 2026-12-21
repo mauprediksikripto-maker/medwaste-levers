@@ -1,0 +1,13 @@
+district,puskesmas_register_2015,puskesmas_inpatient_register,pustu_register,puskesmas_grid_power_register,puskesmas_proxy_before,puskesmas_proxy_after,forecast_saving_before_pct,forecast_saving_after_pct,reporting95_saving_before_pct,reporting95_saving_after_pct,freezers25_detour_saving_pct_unchanged,freezers25_beat_reporting95_before_of6,freezers25_beat_reporting95_after_of6
+Yogyakarta City,18,3,10,18,20,18,1.12,1.18,14.59,15.16,40.16,6,6
+Bandar Lampung City,30,12,50,30,6,30,1.24,0.87,24.8,23.92,26.16,6,5
+Metro City,11,2,6,11,2,11,0.74,1.47,27.44,20.72,30.04,5,6
+Kupang City,11,4,0,,4,11,0.27,0.46,6.08,11.21,28.48,6,6
+Pesawaran,12,4,40,12,11,12,1.04,1.04,15.25,15.25,18.0,5,5
+South Lampung,26,12,74,26,12,26,1.62,1.51,18.12,19.57,24.35,6,5
+Sleman,25,4,70,23,32,25,0.16,1.89,6.79,14.3,28.8,6,6
+East Lampung,33,12,87,33,11,33,1.02,0.83,17.55,17.18,29.91,6,6
+East Sumba,22,8,157,16,21,22,0.77,0.77,15.2,15.04,33.75,6,6
+Gunungkidul,30,15,108,30,24,24,0.13,0.71,5.96,6.85,20.27,6,6
+Palangka Raya City,10,3,44,10,10,10,0.44,0.44,7.43,7.43,20.32,6,6
+Kapuas,26,5,124,,17,26,0.46,0.44,8.83,9.8,19.27,6,6

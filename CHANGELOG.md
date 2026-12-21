@@ -6,6 +6,8 @@
 - Finalised `CITATION.cff` and the repository address.
 - Added `docs/routing_check.py` and `docs/routing_check.csv`: the simulator's cheapest-insertion plus 2-opt tours compared with an OR-Tools guided-local-search reference (needs `pip install ortools`).
 
+- Added `docs/register_2015_districts.csv`, `docs/sensitivity_register.py`, `docs/sensitivity_register_counts.csv` and `docs/official_data_notes.md`: puskesmas counts from the 2015 Ministry of Health register and a sensitivity run with those counts.
+
 ## v1.1.0
 Release accompanying the manuscript.
 

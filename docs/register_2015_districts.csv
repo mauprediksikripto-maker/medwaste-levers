@@ -1,0 +1,13 @@
+district_dir,kemendagri_code,register_name,puskesmas_inpatient,puskesmas_outpatient,puskesmas_total,pln_grid,generator,other_power,pustu
+bandarlampung,1871,Kota Bandar Lampung,12,18,30,30,1,0,50
+lampungselatan,1803,Lampung Selatan,12,14,26,26,2,0,74
+lampungtimur,1804,Lampung Timur,12,21,33,33,3,0,87
+pesawaran,1809,Pesawaran,4,8,12,12,0,0,40
+metro,1872,Kota Metro,2,9,11,11,0,0,6
+gunungkidul,3403,Gunung Kidul,15,15,30,30,0,0,108
+sleman,3404,Sleman,4,21,25,23,7,2,70
+yogyakarta,3471,Kota Yogyakarta,3,15,18,18,0,0,10
+kapuas,6203,Kapuas,5,21,26,,,,124
+palangkaraya,6271,Kota Palangka Raya,3,7,10,10,0,0,44
+kupang,5371,Kota Kupang,4,7,11,,,,0
+sumbatimur,5302,Sumba Timur,8,14,22,16,6,0,157
