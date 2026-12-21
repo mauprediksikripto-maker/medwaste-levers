@@ -1,24 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite it as below."
-title: "Freezers, reports or forecasts? Code and data for comparing levers for compliant medical-waste collection"
+message: "If you use this code or data, please cite the associated manuscript."
+type: software
+title: "Code, instances and raw results for: Freezers, reports or forecasts? Comparing levers for compliant medical-waste collection under storage deadlines"
 authors:
   - family-names: Irawan
     given-names: Dedi
-    orcid: "https://orcid.org/0009-0007-4973-926X"
     affiliation: "Universitas Muhammadiyah Metro"
   - family-names: Sudarmaji
-    orcid: "https://orcid.org/0000-0001-5549-4886"
     affiliation: "Universitas Muhammadiyah Metro"
   - family-names: Samsudin
     given-names: Imam
-    orcid: "https://orcid.org/0009-0006-2482-4209"
     affiliation: "Universitas Muhammadiyah Metro"
-version: "1.1.0"
-date-released: "2026-12-05"
+version: 1.1.0
 license: MIT
+repository-code: "https://github.com/mauprediksikripto-maker/NEW-REPO-NAME"
 keywords:
   - medical waste
   - vehicle routing
-  - chance constraints
-  - value of information
+  - stochastic routing
+  - forecasting
   - Indonesia
