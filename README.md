@@ -9,6 +9,16 @@ days above 0 °C or ninety days at or below 0 °C. The repository simulates coll
 primary-care facilities whose waste is observed only at pickup, and compares three levers that
 lower the cost of compliance: forecasting generation, facility reporting, and freezers.
 
+## Quick check
+
+```bash
+pip install -r requirements.txt
+python check_reproduction.py     # about 10 s: re-runs one district and compares with the stored results
+```
+
+Tested with Python 3.13, numpy 2.5, pandas 3.0 and scipy 1.18; `requirements.txt` states the minimum versions.
+Field definitions are in `DATA_DICTIONARY.md`; `SHA256SUMS.txt` lists checksums of the code and data files.
+
 ## Repository layout
 
 ```
@@ -113,4 +123,4 @@ still at a facility at the start of a day.
 
 ## Citation
 
-See `CITATION.cff`. Please cite the article once published.
+See `CITATION.cff`. Please cite the article once published. Release notes are in `CHANGELOG.md`.
